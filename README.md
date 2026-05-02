@@ -47,11 +47,11 @@ docs/pin-plan.md
 
 ```yaml
 include:
-  - board: nice_nano_v2
+  - board: nice_nano
     shield: matrix13x6
 ```
 
-如果你的板子不是 `nice_nano_v2` 兼容，需要把 `board` 改成对应的 ZMK board 名称。
+如果你的板子不是 `nice_nano` 兼容，需要把 `board` 改成对应的 ZMK board 名称。
 
 ## 下一步
 
@@ -68,4 +68,3 @@ diode-direction = "col2row";
 ```dts
 diode-direction = "row2col";
 ```
-
