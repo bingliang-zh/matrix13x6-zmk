@@ -1,0 +1,7 @@
+if SHIELD_MATRIX13X6
+
+config ZMK_KEYBOARD_NAME
+    default "Matrix13x6"
+
+endif
+

@@ -1,0 +1,11 @@
+build/
+build-*/
+.west/
+modules/
+tools/
+zephyr/
+*.uf2
+*.hex
+*.elf
+*.map
+

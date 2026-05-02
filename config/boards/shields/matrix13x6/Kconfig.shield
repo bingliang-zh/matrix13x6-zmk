@@ -1,0 +1,3 @@
+config SHIELD_MATRIX13X6
+    def_bool $(shields_list_contains,matrix13x6)
+
